@@ -1,0 +1,12 @@
+
+# Données
+data/raw/*
+!data/raw/.gitkeep
+data/clean/*
+!data/clean/.gitkeep
+
+# Environnement et fichiers temporaires
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
